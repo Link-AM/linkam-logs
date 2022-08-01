@@ -103,18 +103,20 @@ function getStackInfo(stackIndex) {
     }
 }
 
-export const silly = function () {
-    log.silly.apply(log, formatLogArguments(arguments))
-}
-export const debug = function () {
-    log.debug.apply(log, formatLogArguments(arguments))
-}
-export const info = function () {
-    log.info.apply(log, formatLogArguments(arguments))
-}
-export const warn = function () {
-    log.warn.apply(log, formatLogArguments(arguments))
-}
-export const error = function () {
-    log.error.apply(log, formatLogArguments(arguments))
+module.exports = {
+    silly: function() {
+        log.silly.apply(log, formatLogArguments(arguments))
+    },
+    debug: function() {
+        log.debug.apply(log, formatLogArguments(arguments))
+    },
+    info: function() {
+        log.info.apply(log, formatLogArguments(arguments))
+    },
+    warn: function() {
+        log.warn.apply(log, formatLogArguments(arguments))
+    },
+    error: function() {
+        log.error.apply(log, formatLogArguments(arguments))
+    }
 }
