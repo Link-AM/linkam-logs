@@ -1,7 +1,7 @@
 {
   "name": "linkam-logs",
-  "version": "1.0.1",
-  "description": "",
+  "version": "2.0.0",
+  "description": "Adds a clickable file and line number to every winston log",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -24,7 +24,10 @@
     "url": "https://github.com/Link-AM/linkam-logs/issues"
   },
   "homepage": "https://github.com/Link-AM/linkam-logs#readme",
-  "dependencies": {
+  "engines": {
+    "node": ">=22.12"
+  },
+  "peerDependencies": {
     "winston": "^3.8.1"
   }
 }
